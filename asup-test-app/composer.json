@@ -1,0 +1,13 @@
+{
+    "name": "test/asup-demo",
+    "description": "A broken app to test ASUP.io functionality",
+    "require": {
+        "php": ">=7.4",
+        "monolog/monolog": "^1.25"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
